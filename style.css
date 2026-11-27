@@ -256,3 +256,70 @@ section:not(.hero) { padding: 90px 0; }
   html { scroll-behavior: auto; }
   .banner { animation: none; }
 }
+
+/* ---------- Blog ---------- */
+.topbar.solid { position: static; background: var(--ink); }
+.topbar.solid nav a { color: #fff; }
+.topbar.solid nav a:hover { color: var(--gold); }
+
+.inner h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  margin: 0 0 .6em;
+}
+.inner .eyebrow a { color: inherit; text-decoration: none; }
+
+.post { padding: 70px 0 90px; }
+.post-hero { width: 100%; height: auto; border-radius: 6px; margin: 0 0 1.6em; }
+.post-content h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); margin: 1.6em 0 .6em; }
+.post-content h3 { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 1.15rem; margin: 1.6em 0 .5em; }
+.post-content h4 { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 1rem; margin: 1.4em 0 .4em; }
+.post-content img { display: block; max-width: 100%; height: auto; border-radius: 6px; margin: 1.6em auto; }
+.post-content figure { margin: 1.6em 0; }
+.post-content figcaption { font-size: .85rem; color: #777; text-align: center; }
+.post-content blockquote {
+  margin: 1.6em 0; padding: .4em 0 .4em 1.2em;
+  border-left: 4px solid var(--gold);
+  font-family: "Playfair Display", serif; font-size: 1.15rem; color: var(--ink);
+}
+.post-content ul, .post-content ol { padding-left: 1.3em; }
+.post-content li { margin-bottom: .4em; }
+.post-content table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-size: .95rem; }
+.post-content th, .post-content td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+
+.post-cta {
+  margin-top: 3em; padding: 28px;
+  background: var(--cream);
+  border-top: 5px solid var(--orange);
+  border-radius: 6px;
+}
+.post-cta p { margin: 0 0 .4em; }
+
+.blog-head { background: var(--cream); padding: 80px 0 50px !important; }
+.blog-list { padding-top: 60px !important; }
+.post-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.post-card {
+  display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--line); border-radius: 6px; overflow: hidden;
+  text-decoration: none; color: var(--text);
+  transition: transform .15s, box-shadow .15s;
+}
+.post-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,12,48,.1); }
+.post-card img, .post-card .ph { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--cream); }
+.pc-body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 24px; }
+.pc-body h2 { font-size: 1.3rem; font-weight: 500; margin: 0 0 .5em; }
+.pc-body p { margin: 0 0 1em; font-size: .95rem; }
+.pc-date { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); margin-bottom: .5em !important; }
+.post-card .go { margin-top: auto; font-family: "Montserrat", sans-serif; font-weight: 600; font-size: .9rem; color: var(--navy); }
+
+.writing { background: #fff; }
+.writing .more { text-align: center; margin-top: 2em; }
+
+@media (max-width: 900px) {
+  .post-cards { grid-template-columns: 1fr 1fr; }
+  .post { padding: 50px 0 64px; }
+}
+@media (max-width: 600px) {
+  .post-cards { grid-template-columns: 1fr; }
+}
