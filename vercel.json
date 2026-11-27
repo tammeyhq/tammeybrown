@@ -2,10 +2,14 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/about", "destination": "/#about", "permanent": false },
-    { "source": "/contact", "destination": "/#contact", "permanent": false },
-    { "source": "/services", "destination": "/#learn", "permanent": false },
-    { "source": "/uffda-academy", "destination": "https://uffdaacademy.com", "permanent": false },
-    { "source": "/(home|home-old|testimonials|why-choose-me|portfolio|tip-tammey|kristi|checkout|customer-dashboard|order-confirmation)", "destination": "/", "permanent": false }
+    { "source": "/about", "destination": "/#about", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/services", "destination": "/#learn", "permanent": true },
+    { "source": "/uffda-academy", "destination": "https://uffdaacademy.com", "permanent": true },
+    { "source": "/(home|home-old|testimonials|why-choose-me|portfolio|tip-tammey|kristi|checkout|customer-dashboard|order-confirmation|privacy-policy|terms-of-service|disclaimer)", "destination": "/", "permanent": true },
+    { "source": "/(category|tag|author)/:path*", "destination": "/", "permanent": true },
+    { "source": "/(feed|comments/feed)", "destination": "/", "permanent": true },
+    { "source": "/(wp-admin|wp-login.php|wp-content|wp-includes|wp-json)/:path*", "destination": "/", "permanent": false },
+    { "source": "/(wp-admin|wp-login.php|xmlrpc.php)", "destination": "/", "permanent": false }
   ]
 }
